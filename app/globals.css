@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .tech-card {
+        @apply bg-slate-900/50 backdrop-blur-md border border-slate-700/50 hover:border-cyan-500/50 transition-all duration-300;
+    }
+
+    .neon-text {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-emerald-400;
+    }
+
+    .btn-primary {
+        @apply bg-gradient-to-r from-cyan-600 to-emerald-600 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-cyan-500/20 hover:scale-105 transition-transform;
+    }
+}
